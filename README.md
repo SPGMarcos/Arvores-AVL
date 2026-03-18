@@ -43,7 +43,7 @@ Conforme os requisitos da avaliação, foram realizados os seguintes testes para
 - main.py: Código-fonte com as implementações e lógica dos experimentos.
 - grafico_3_1_3_bst.png: Gráfico de desempenho da BST com inserções ordenadas.
 - grafico_3_2_3_avl.png: Gráfico de desempenho da AVL com inserções ordenadas.
-- README: Relatório contendo a análise dos dados e nomes dos membros.
+- Relatorio.pdf: Relatório contendo a análise dos dados e nomes dos membros.
 
 ## 👨‍💻 Autores
 
