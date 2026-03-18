@@ -48,6 +48,9 @@ Conforme os requisitos da avaliação, foram realizados os seguintes testes para
 ## 👨‍💻 Autores
 
 Marcos Gabriel Ferreira Miranda  
-Instituição: Centro Federal de Educação Tecnológica de Minas Gerais (CEFET-MG).
-Disciplina: Algoritmos e Estruturas de Dados II.
+
+Centro Federal de Educação Tecnológica de Minas Gerais (CEFET-MG).
+
+Algoritmos e Estruturas de Dados II.
+
 Professor: Thiago de Souza Rodrigues.
